@@ -122,12 +122,6 @@ For example, after the first restore succeeds on the target:
 4. Set up the original machine with the same TezBake version, network, and apps.
 5. Unpack the target-created archive on the original machine and verify it with `tezbake info`.
 
-## Validation Record
-
-This procedure was exercised in December 2026 with TezBake `0.24.0-alpha` on Bakingnet. The source was a local Linux host and the target was an Ubuntu Server 24.04.5 VM running under QEMU/KVM. The test used a full archive containing three apps (node, signer, and DAL); the archive was about 1.9 GB and its SHA-256 matched after transfer in both directions. The `backup-test` wallet identity was present after restoration, and the user confirmed the local-to-VM-to-local round trip completed.
-
-The test wallet was a disposable soft wallet and was not configured as a baker key. This validates restoring the archived data and wallet identity; it does not validate active baking or DAL attestation.
-
 ---
 
 ## Related Guides
